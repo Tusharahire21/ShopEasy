@@ -1,59 +1,178 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🛒 ShopEasy - E-Commerce Web Application
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Laravel](https://img.shields.io/badge/Laravel-12-red)
+![PHP](https://img.shields.io/badge/PHP-8.2-blue)
+![MySQL](https://img.shields.io/badge/MySQL-Database-orange)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple)
+![License](https://img.shields.io/badge/License-Educational-green)
 
-## About Laravel
+## 📖 Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**ShopEasy** is a modern **E-Commerce Web Application** developed using **Laravel 12**. It provides a secure and user-friendly platform for managing products and categories while allowing customers to browse products and add them to a shopping cart.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+This project was developed as an **MCA Mini Project** to demonstrate practical implementation of modern web development concepts using the Laravel framework.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## ✨ Features
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### 👨‍💼 Admin Module
+- Secure Authentication (Login & Register)
+- Dashboard with Statistics
+- Category Management (CRUD)
+- Product Management (CRUD)
+- Product Image Upload
+- Search Products
+- Pagination
+- Responsive Admin Interface
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🛍️ Customer Module
+- Home Page
+- Product Listing
+- Product Details
+- Shopping Cart
+- Responsive User Interface
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 🛠️ Technology Stack
 
-### Premium Partners
+| Technology | Purpose |
+|------------|---------|
+| Laravel 12 | Backend Framework |
+| PHP 8.2 | Server-side Programming |
+| MySQL | Database |
+| Bootstrap 5 | Frontend Framework |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript | Client-side Functionality |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## 📂 Project Structure
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```
+ShopEasy
+│
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+├── public/
+├── resources/
+├── routes/
+├── storage/
+├── composer.json
+└── README.md
+```
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 🚀 Installation
 
-## Security Vulnerabilities
+### Clone Repository
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+git clone https://github.com/Tusharahire21/ShopEasy.git
+```
 
-## License
+### Open Project
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+cd ShopEasy
+```
+
+### Install Dependencies
+
+```bash
+composer install
+```
+
+```bash
+npm install
+```
+
+### Create Environment File
+
+```bash
+cp .env.example .env
+```
+
+### Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### Configure Database
+
+Update your **.env** file:
+
+```env
+DB_DATABASE=shopeasy
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### Run Migration
+
+```bash
+php artisan migrate
+```
+
+### Create Storage Link
+
+```bash
+php artisan storage:link
+```
+
+### Start Server
+
+```bash
+php artisan serve
+```
+
+---
+
+## 📸 Screenshots
+
+- Login Page
+- Dashboard
+- Category Management
+- Product Management
+- Home Page
+- Product Details
+- Shopping Cart
+
+> *(Screenshots can be added here later.)*
+
+---
+
+## 🔮 Future Enhancements
+
+- Online Payment Gateway
+- Order Management
+- Wishlist
+- Product Reviews & Ratings
+- Email Notifications
+- Sales Reports
+- Admin Analytics
+- Invoice Generation
+
+---
+
+## 👨‍💻 Developer
+
+**Tushar Ahire**
+
+MCA Student
+
+---
+
+## 📄 License
+
+This project is developed for **educational and academic purposes**.
+
+---
+
+⭐ If you like this project, don't forget to star the repository.
